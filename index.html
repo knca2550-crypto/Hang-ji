@@ -107,16 +107,25 @@ a{text-decoration:none;color:inherit}
 
 .glass{background:rgba(255,255,255,.78);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 8px 26px rgba(145,201,170,.2)}
 
-.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
-.quick-card{padding:16px 4px;text-align:center;color:var(--brown-dark);border:1px solid rgba(255,255,255,.95);background:rgba(255,255,255,.78);backdrop-filter:blur(12px);border-radius:20px;box-shadow:0 8px 22px rgba(145,201,170,.18)}
-.quick-icon{width:44px;height:44px;margin:0 auto 8px;border-radius:15px;background:linear-gradient(135deg,var(--mint-soft),#fff);display:flex;align-items:center;justify-content:center;font-size:20px;box-shadow:inset 0 0 0 1px var(--mint)}
-.quick-card b{font-size:11px;font-weight:500}
+/* การ์ดช่องทางการติดต่อ */
+.contact-card-stack{display:flex;flex-direction:column;gap:12px}
+.contact-banner{display:flex;align-items:center;gap:13px;padding:15px}
+.contact-badges{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,var(--mint-soft),#fff);display:flex;align-items:center;justify-content:center;gap:4px;box-shadow:inset 0 0 0 1px var(--mint);flex-shrink:0}
+.badge-line{width:22px;height:22px;border-radius:50%;background:#91c9aa;color:#fff;font-size:8px;font-weight:700;display:grid;place-items:center}
+.badge-fb{width:22px;height:22px;border-radius:50%;background:#dbe6f6;color:#7b93bd;font-size:12px;font-weight:700;display:grid;place-items:center}
+.contact-info{flex:1;min-width:0}
+.contact-info b{color:var(--brown-dark);font-size:13px;display:block}
+.contact-info p{margin:3px 0 0;font-size:10px;color:var(--brown);opacity:.85}
+.soft-btn{border:0;background:linear-gradient(135deg,var(--mint),var(--mint-2));color:var(--brown-dark);border-radius:12px;padding:9px 14px;font-size:11px;font-weight:600;white-space:nowrap}
+.ghost-btn{border:1px solid rgba(146,121,102,.18);background:rgba(247,245,240,.9);color:var(--brown-dark);border-radius:12px;padding:9px 14px;font-size:11px;font-weight:500;white-space:nowrap}
 
-.pay{display:flex;align-items:center;gap:13px;padding:15px}
-.pay-icon{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,var(--mint-soft),#fff);display:grid;place-items:center;font-size:25px;box-shadow:inset 0 0 0 1px var(--mint)}
-.pay-info{flex:1}.pay-info b{color:var(--brown-dark)}
-.pay-info p{margin:3px 0 0;font-size:10px;color:var(--brown);opacity:.85}
-.soft-btn{border:0;background:linear-gradient(135deg,var(--mint),var(--mint-2));color:var(--brown-dark);border-radius:12px;padding:9px 14px;font-size:11px;font-weight:600}
+.channel-row{display:flex;align-items:center;gap:13px;padding:14px 16px}
+.channel-icon{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex-shrink:0;font-weight:700}
+.channel-icon.line{background:#eaf5ef;color:#78b896;font-size:11px}
+.channel-icon.fb{background:#eaf0fa;color:#7c95c2;font-size:20px}
+.channel-text{flex:1;min-width:0}
+.channel-text b{display:block;font-size:13px;color:var(--brown-dark)}
+.channel-text p{margin:2px 0 0;font-size:10px;color:var(--brown);opacity:.85}
 
 .portfolio{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}
 .work{position:relative;aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,var(--mint-soft),var(--cream));box-shadow:0 8px 22px rgba(145,201,170,.2);border:3px solid #fff;cursor:pointer}
@@ -149,10 +158,6 @@ a{text-decoration:none;color:inherit}
 .queue-box p{margin:0;font-size:10px;color:var(--brown)}
 .queue-btn{border:0;white-space:nowrap;border-radius:14px;padding:12px 15px;font-size:11px;font-weight:500;color:#fff;background:linear-gradient(135deg,var(--mint-2),var(--mint-3));box-shadow:0 6px 16px rgba(111,176,140,.5)}
 
-.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}
-.contact-btn{display:flex;align-items:center;gap:10px;padding:14px;border-radius:18px;font-size:12px;font-weight:500;color:var(--brown-dark);background:rgba(255,255,255,.88);border:1px solid var(--mint-soft);box-shadow:0 6px 18px rgba(145,201,170,.16)}
-.contact-icon{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font-size:16px;background:linear-gradient(135deg,var(--mint-soft),#fff);box-shadow:inset 0 0 0 1px var(--mint)}
-
 .footer{text-align:center;padding:34px 16px 10px;font-size:10px;line-height:1.8;color:var(--brown)}
 
 .bottom-nav{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:calc(100% - 28px);max-width:420px;z-index:30;
@@ -173,9 +178,6 @@ a{text-decoration:none;color:inherit}
 .modal-price{font-size:24px;font-weight:700;color:var(--mint-3);margin:6px 0 14px}
 .modal-input{width:100%;border:1px solid var(--mint);background:var(--cream);border-radius:14px;padding:12px 14px;margin:6px 0 10px;outline:0;color:var(--brown-dark);font-size:13px}
 .primary-btn{width:100%;border:0;border-radius:16px;padding:14px;font-size:13px;font-weight:500;color:#fff;background:linear-gradient(135deg,var(--mint-2),var(--mint-3));box-shadow:0 8px 20px rgba(111,176,140,.45);margin-top:6px}
-.qr-img{display:block;width:210px;max-width:100%;margin:14px auto;border-radius:18px;border:4px solid var(--mint-soft)}
-.bank-box{background:var(--mint-soft);border:1px dashed var(--mint-2);border-radius:16px;padding:14px;text-align:center;margin:12px 0}
-.bank-box b{display:block;font-size:16px;color:var(--brown-dark);margin:4px 0}
 .q-result-card{border:1px solid var(--mint);background:var(--mint-soft);border-radius:16px;padding:12px;margin-top:10px;font-size:12px;color:var(--brown-dark)}
 
 #toast{position:fixed;top:calc(16px + env(safe-area-inset-top,0px));left:50%;z-index:200;max-width:calc(100% - 40px);padding:12px 18px;border-radius:30px;font-size:12px;color:#fff;background:var(--brown-dark);box-shadow:0 10px 30px rgba(0,0,0,.2);transform:translate(-50%,-90px);transition:transform .45s cubic-bezier(.2,.9,.3,1.2);text-align:center}
@@ -226,27 +228,45 @@ a{text-decoration:none;color:inherit}
     <span class="open-label"><i class="dot"></i><span id="openStatus">OPEN FOR ORDER</span></span>
   </div>
 
-  <section class="section reveal">
-    <div class="section-head"><div>
-      <div class="section-title" id="welcomeTitle">Welcome ♡</div>
-      <div class="section-sub" id="welcomeSub">ยินดีต้อนรับสู่ร้าน Hang Ji</div>
-    </div></div>
-    <div class="quick-grid">
-      <button class="quick-card tap" onclick="go('account')"><div class="quick-icon">♡</div><b>มุมบัญชี</b></button>
-      <button class="quick-card tap" onclick="go('portfolio')"><div class="quick-icon">✿</div><b id="quickPortfolio">ตัวอย่างผลงาน</b></button>
-      <button class="quick-card tap" onclick="go('contact')"><div class="quick-icon">☏</div><b id="quickContact">ติดต่อเรา</b></button>
+  <section class="section reveal" id="contact">
+    <div class="section-head">
+      <div>
+        <div class="section-title" id="titleContact">ช่องทางการติดต่อ ♡</div>
+        <div class="section-sub">ช่องทางการติดต่อร้าน</div>
+      </div>
+      <span class="small-link">Contact us</span>
     </div>
-  </section>
 
-  <section class="section reveal" id="account">
-    <div class="section-head"><div>
-      <div class="section-title">Payment ♡</div>
-      <div class="section-sub">ช่องทางการชำระเงิน</div>
-    </div></div>
-    <div class="glass pay">
-      <div class="pay-icon">▦</div>
-      <div class="pay-info"><b>ช่องทางชำระเงิน</b><p>ดูเลขบัญชี / สแกน QR Code</p></div>
-      <button class="soft-btn tap" onclick="showQR()">ดูข้อมูล</button>
+    <div class="contact-card-stack">
+      <div class="glass contact-banner">
+        <div class="contact-badges">
+          <span class="badge-line">LINE</span>
+          <span class="badge-fb">f</span>
+        </div>
+        <div class="contact-info">
+          <b>ช่องทางการติดต่อ</b>
+          <p>Contact Us</p>
+        </div>
+        <button class="soft-btn tap" onclick="openContactModal()">ดูข้อมูล</button>
+      </div>
+
+      <div class="glass channel-row">
+        <div class="channel-icon line">LINE</div>
+        <div class="channel-text">
+          <b>LINE</b>
+          <p>ทักแชทสอบถาม / สั่งซื้อ</p>
+        </div>
+        <button class="soft-btn tap" onclick="return contactLink('line')">ติดต่อเรา</button>
+      </div>
+
+      <div class="glass channel-row">
+        <div class="channel-icon fb">f</div>
+        <div class="channel-text">
+          <b>Facebook</b>
+          <p>ทักแชทสอบถาม / สั่งซื้อ</p>
+        </div>
+        <button class="ghost-btn tap" onclick="return contactLink('facebook')">ทักแชท</button>
+      </div>
     </div>
   </section>
 
@@ -275,17 +295,6 @@ a{text-decoration:none;color:inherit}
     <div class="queue-box">
       <div><h3>เช็กคิวงานของคุณ ♡</h3><p>ตรวจสอบความคืบหน้าของงาน</p></div>
       <button class="queue-btn tap" onclick="openQueue()">เช็กคิว →</button>
-    </div>
-  </section>
-
-  <section class="section reveal" id="contact">
-    <div class="section-head"><div>
-      <div class="section-title" id="titleContact">ติดต่อเรา</div>
-      <div class="section-sub">ช่องทางการติดต่อร้าน</div>
-    </div></div>
-    <div class="contact-grid">
-      <a class="contact-btn tap" href="#contact" onclick="return contactLink('line')"><div class="contact-icon">💬</div>LINE</a>
-      <a class="contact-btn tap" href="#contact" onclick="return contactLink('facebook')"><div class="contact-icon">♡</div>Facebook</a>
     </div>
   </section>
 
@@ -329,8 +338,6 @@ const DEFAULT_DATA = {
   openStatus: "OPEN FOR ORDER",
   coverTitle: "Hang Ji ♡",
   coverSub: "YOUR LITTLE ONLINE SHOP",
-  welcomeTitle: "Welcome ♡",
-  welcomeSub: "ยินดีต้อนรับสู่ร้าน Hang Ji",
   footerText: "Thank you for visiting Hang Ji ♡\nHave a lovely day! ✿",
   line: "https://line.me",
   facebook: "https://facebook.com",
@@ -347,7 +354,7 @@ const DEFAULT_DATA = {
   customFunctions: [],
   products: [],
   queue: [],
-  titles: { products:"สินค้าและบริการ", portfolio:"ตัวอย่างผลงาน", queue:"เช็กคิวงาน", contact:"ติดต่อเรา" }
+  titles: { products:"สินค้าและบริการ", portfolio:"ตัวอย่างผลงาน", queue:"เช็กคิวงาน", contact:"ช่องทางการติดต่อ ♡" }
 };
 
 const Q_LABELS = { wait:"รอคิว", doing:"กำลังทำ", done:"เสร็จแล้ว", sent:"ส่งมอบแล้ว" };
@@ -401,17 +408,13 @@ function applyStore(){
   $("openStatus").textContent = DATA.openStatus;
   $("coverTitle").textContent = DATA.coverTitle;
   $("coverSub").textContent = DATA.coverSub;
-  $("welcomeTitle").textContent = DATA.welcomeTitle;
-  $("welcomeSub").textContent = DATA.welcomeSub;
   $("footerText").innerHTML = escapeHTML(DATA.footerText).replace(/\n/g, "<br>");
 
   const t = DATA.titles;
   $("titleProducts").textContent = t.products || "สินค้าและบริการ";
   $("titlePortfolio").textContent = t.portfolio || "ตัวอย่างผลงาน";
   $("titleQueue").textContent = t.queue || "เช็กคิวงาน";
-  $("titleContact").textContent = t.contact || "ติดต่อเรา";
-  $("quickPortfolio").textContent = t.portfolio || "ตัวอย่างผลงาน";
-  $("quickContact").textContent = t.contact || "ติดต่อเรา";
+  $("titleContact").textContent = t.contact || "ช่องทางการติดต่อ ♡";
 
   const cov = safeURL(DATA.cover), av = safeURL(DATA.avatar);
   const oldCov = $("cover").querySelector("img");
@@ -422,7 +425,6 @@ function applyStore(){
   $("avatar").innerHTML = av ? `<img src="${escapeHTML(av)}" alt="${escapeHTML(DATA.shopName)}">` : `<div>♡</div>`;
 
   const fn = DATA.functions;
-  $("account").classList.toggle("hidden", fn.payment === false);
   $("portfolio").classList.toggle("hidden", fn.portfolio === false);
   $("products").classList.toggle("hidden", fn.products === false);
   $("queue").classList.toggle("hidden", fn.queue === false);
@@ -548,17 +550,14 @@ function checkQueue(){
   `).join("");
 }
 
-function showQR(){
-  const src=safeURL(DATA.qr);
+function openContactModal(){
+  const lineUrl = safeURL(DATA.line) || "https://line.me";
+  const fbUrl = safeURL(DATA.facebook) || "https://facebook.com";
   openModal(`
-    <h3>ช่องทางการชำระเงิน ♡</h3>
-    ${src ? `<img class="qr-img" src="${escapeHTML(src)}" alt="QR Code">` : ''}
-    <div class="bank-box">
-      <span style="font-size:11px;opacity:.85">${escapeHTML(DATA.bankName)}</span>
-      <b>${escapeHTML(DATA.accountNo)}</b>
-      <span style="font-size:12px">${escapeHTML(DATA.accountName)}</span>
-    </div>
-    <button class="primary-btn tap" onclick="copyText('${escapeHTML(DATA.accountNo)}', 'คัดลอกเลขบัญชีแล้ว ♡')">คัดลอกเลขบัญชี</button>
+    <h3>ช่องทางการติดต่อ ♡</h3>
+    <p>เลือกช่องทางที่สะดวกเพื่อทักแชทสอบถามหรือสั่งซื้อได้เลยค่ะ</p>
+    <button class="primary-btn tap" onclick="window.open('${escapeHTML(lineUrl)}','_blank','noopener')">ทักแชททาง LINE</button>
+    <button class="primary-btn tap" style="background:linear-gradient(135deg,#9fb4d8,#7c95c2)" onclick="window.open('${escapeHTML(fbUrl)}','_blank','noopener')">ทักแชททาง Facebook</button>
   `);
 }
 
