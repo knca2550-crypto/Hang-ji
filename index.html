@@ -9,7 +9,7 @@
 <style>
 :root{
   --mint:#bfe9d7; --mint-2:#91c9aa; --mint-3:#6fb08c; --mint-soft:#edf8f1;
-  --brown:#927966; --brown-dark:#5f4a3c; --cream:#fffaf3; --pink:#ffc9d6;
+  --brown:#927966; --brown-dark:#5f4a3c; --cream:#fffaf3; --mint-accent:#bfe9d7;
   --bg-top:#d9f2e5; --bg-mid:#f3fbf6; --bg-bot:#fffaf3;
   --glow:rgba(145,201,170,.75);
   color-scheme:light;
@@ -24,7 +24,7 @@ a{text-decoration:none;color:inherit}
 .bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(180deg,var(--bg-top) 0%,var(--bg-mid) 45%,var(--bg-bot) 100%)}
 .blob{position:absolute;border-radius:50%;filter:blur(40px);opacity:.55;animation:drift 14s ease-in-out infinite}
 .blob.b1{width:260px;height:260px;background:var(--mint-2);top:-60px;left:-70px}
-.blob.b2{width:220px;height:220px;background:var(--pink);top:38%;right:-80px;animation-delay:-5s;opacity:.4}
+.blob.b2{width:220px;height:220px;background:var(--mint-accent);top:38%;right:-80px;animation-delay:-5s;opacity:.45}
 .blob.b3{width:280px;height:280px;background:var(--mint);bottom:-90px;left:-60px;animation-delay:-9s}
 @keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(30px,-40px) scale(1.12)}}
 
@@ -42,7 +42,7 @@ a{text-decoration:none;color:inherit}
 .eye{position:absolute;top:36px;width:10px;height:13px;background:var(--brown-dark);border-radius:50%;animation:blink 3s infinite}
 .eye.l{left:30px}.eye.r{right:30px}
 .eye::after{content:"";position:absolute;top:2px;left:2px;width:4px;height:4px;background:#fff;border-radius:50%}
-.cheek{position:absolute;top:52px;width:16px;height:9px;background:var(--pink);border-radius:50%;opacity:.9}
+.cheek{position:absolute;top:52px;width:16px;height:9px;background:var(--mint-accent);border-radius:50%;opacity:.9}
 .cheek.l{left:16px}.cheek.r{right:16px}
 .mouth{position:absolute;top:54px;left:50%;width:12px;height:7px;margin-left:-6px;border-bottom:3px solid var(--brown-dark);border-radius:0 0 12px 12px}
 .shadow{width:70px;height:10px;border-radius:50%;background:rgba(113,91,76,.18);margin-top:14px;animation:shadow 1.1s ease-in-out infinite}
@@ -52,7 +52,7 @@ a{text-decoration:none;color:inherit}
 .load-title{margin-top:20px;font-size:28px;font-weight:700;letter-spacing:2px;color:var(--brown-dark)}
 .load-sub{font-size:12px;color:var(--brown);opacity:.8;margin-top:4px}
 .load-bar{width:170px;height:8px;border-radius:10px;background:rgba(255,255,255,.7);margin-top:20px;overflow:hidden}
-.load-bar i{display:block;height:100%;width:0;border-radius:10px;background:linear-gradient(90deg,var(--mint-2),var(--pink),var(--mint-2));background-size:200%;animation:fill 1s ease forwards,shine 1s linear infinite}
+.load-bar i{display:block;height:100%;width:0;border-radius:10px;background:linear-gradient(90deg,var(--mint-2),var(--mint),var(--mint-2));background-size:200%;animation:fill 1s ease forwards,shine 1s linear infinite}
 @keyframes fill{to{width:100%}}
 @keyframes shine{to{background-position:-200% 0}}
 .load-float{position:absolute;font-size:18px;opacity:.7;animation:floaty 4s ease-in-out infinite}
@@ -76,7 +76,7 @@ a{text-decoration:none;color:inherit}
 .menu-btn{width:42px;height:42px;border:1px solid rgba(255,255,255,.9);border-radius:14px;background:rgba(255,255,255,.65);backdrop-filter:blur(10px);color:var(--brown-dark);font-size:16px;box-shadow:0 4px 14px rgba(145,201,170,.25)}
 
 .cover{position:relative;margin:0 16px;height:175px;border-radius:26px;overflow:hidden;
-  background:linear-gradient(120deg,var(--mint-2),var(--mint-soft),var(--pink),var(--mint-2));background-size:300% 300%;animation:flow 10s ease infinite;
+  background:linear-gradient(120deg,var(--mint-2),var(--mint-soft),var(--mint-accent),var(--mint-2));background-size:300% 300%;animation:flow 10s ease infinite;
   display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px rgba(145,201,170,.38)}
 @keyframes flow{50%{background-position:100% 50%}}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -88,7 +88,7 @@ a{text-decoration:none;color:inherit}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 
 .profile{text-align:center;margin-top:-44px;position:relative;padding:0 20px}
-.avatar{position:relative;width:92px;height:92px;margin:auto;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--mint-2),var(--pink),var(--mint));animation:pulse 3s ease-in-out infinite}
+.avatar{position:relative;width:92px;height:92px;margin:auto;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--mint-2),var(--mint-accent),var(--mint));animation:pulse 3s ease-in-out infinite}
 .avatar>div,.avatar>img{width:100%;height:100%;border-radius:50%;border:4px solid #fff;background:var(--mint-soft);color:var(--brown-dark);object-fit:cover;display:flex;align-items:center;justify-content:center;font-size:32px}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(145,201,170,.55)}50%{box-shadow:0 0 0 12px rgba(145,201,170,0)}}
 .profile h1{font-size:25px;margin:10px 0 0;color:var(--brown-dark)}
@@ -101,7 +101,7 @@ a{text-decoration:none;color:inherit}
 .section.hidden{display:none!important}
 .section-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:14px}
 .section-title{font-size:17px;font-weight:600;color:var(--brown-dark)}
-.section-title::after{content:"";display:block;width:26px;height:3px;border-radius:3px;margin-top:4px;background:linear-gradient(90deg,var(--mint-2),var(--pink))}
+.section-title::after{content:"";display:block;width:26px;height:3px;border-radius:3px;margin-top:4px;background:linear-gradient(90deg,var(--mint-2),var(--mint))}
 .section-sub{font-size:10px;color:var(--brown);opacity:.8;margin-top:5px}
 .small-link{font-size:11px;color:var(--mint-3)}
 
@@ -347,7 +347,7 @@ const DEFAULT_DATA = {
   qr: "", cover: "", avatar: "",
   portfolio: ["", "", "", ""],
   colors: {
-    mint:"#bfe9d7", mint2:"#91c9aa", mint3:"#6fb08c", pink:"#ffc9d6",
+    mint:"#bfe9d7", mint2:"#91c9aa", mint3:"#6fb08c", mintAccent:"#bfe9d7",
     brown:"#927966", brownDark:"#5f4a3c", bgTop:"#d9f2e5", bgMid:"#f3fbf6", bgBot:"#fffaf3"
   },
   functions: { payment: true, portfolio: true, products: true, queue: true, contact: true },
@@ -391,7 +391,7 @@ function applyStore(){
   r.setProperty("--mint", c.mint);
   r.setProperty("--mint-2", c.mint2);
   r.setProperty("--mint-3", c.mint3);
-  r.setProperty("--pink", c.pink);
+  r.setProperty("--mint-accent", c.mintAccent || c.mint);
   r.setProperty("--brown", c.brown);
   r.setProperty("--brown-dark", c.brownDark);
   r.setProperty("--bg-top", c.bgTop);
