@@ -98,19 +98,6 @@
   display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px rgba(147,4,0,.22)}
 @keyframes flow{50%{background-position:100% 50%}}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.cover-text{
-  position:relative;
-  text-align:center;
-  color:#930400;
-  padding:10px 20px;
-  border-radius:18px;
-  background:rgba(255,250,240,.94);
-  border:1px solid rgba(255,255,255,.9);
-  box-shadow:0 8px 22px rgba(147,4,0,.22),inset 0 2px 4px #FFF;
-  backdrop-filter:blur(6px);
-}
-.cover-text b{display:block;font-size:25px;font-weight:700;letter-spacing:1.2px;background:linear-gradient(180deg,#A81712,#7A0300);-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 0 #FFF) drop-shadow(0 3px 6px rgba(147,4,0,.16))}
-.cover-text small{font-size:10px;font-weight:600;letter-spacing:3px;color:#8C423E;text-shadow:0 1px 0 #FFF}
 .spark{position:absolute;color:#DCE9FA;text-shadow:0 0 10px #95BAEB;animation:twinkle 3s ease-in-out infinite}
 @keyframes twinkle{0%,100%{opacity:.3;transform:scale(.7)}50%{opacity:1;transform:scale(1.2)}}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
@@ -247,7 +234,6 @@
     <span class="spark" style="top:60%;left:24%;font-size:10px;animation-delay:-1s">✧</span>
     <span class="spark" style="top:24%;right:16%;font-size:16px;animation-delay:-2s">✦</span>
     <span class="spark" style="bottom:18%;right:26%;font-size:11px;animation-delay:-.5s">✧</span>
-    <div class="cover-text"><b id="coverTitle">Hang Ji ♡</b><small id="coverSub">YOUR LITTLE ONLINE SHOP</small></div>
   </div>
 
   <div class="profile">
@@ -454,8 +440,6 @@ function applyStore(){
   $("shopName").textContent = DATA.shopName;
   $("shopBio").textContent = DATA.shopBio;
   $("openStatus").textContent = DATA.openStatus;
-  $("coverTitle").textContent = DATA.coverTitle;
-  $("coverSub").textContent = DATA.coverSub;
   $("footerText").innerHTML = escapeHTML(DATA.footerText).replace(/\n/g, "<br>");
 
   const t = DATA.titles;
