@@ -173,9 +173,12 @@
 .queue-box p{margin:0;font-size:10px;color:var(--brown)}
 .queue-btn{border:0;white-space:nowrap;border-radius:14px;padding:12px 15px;font-size:11px;font-weight:500;color:#FFF7E6;background:linear-gradient(135deg,#930400,#A81712);box-shadow:0 6px 16px rgba(147,4,0,.28)}
 
+#payCard p{margin:6px 0;font-size:12px;color:var(--brown)}
+#payCard .soft-btn{margin-top:10px}
+
 .footer{text-align:center;padding:34px 16px 10px;font-size:10px;line-height:1.8;color:var(--brown)}
 
-.bottom-nav{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:calc(100% - 28px);max-width:420px;z-index:30;
+.bottom-nav{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:calc(100% - 28px);max-width:440px;z-index:30;
   display:flex;justify-content:space-around;padding:8px;border-radius:26px;background:rgba(255,247,230,.94);backdrop-filter:blur(16px);border:1px solid rgba(149,186,235,.6);box-shadow:0 12px 34px rgba(147,4,0,.14)}
 .nav-item{flex:1;border:0;background:none;color:var(--brown);font-size:9px;padding:7px 0;border-radius:18px;display:flex;flex-direction:column;align-items:center;gap:3px;transition:.3s}
 .nav-item span{font-size:19px;transition:.3s}
@@ -219,7 +222,6 @@
   <div class="load-bar"><i></i></div>
 </div>
 
-<!-- พื้นหลังลายดาว -->
 <div class="bg"></div>
 <div id="toast"></div>
 
@@ -246,40 +248,25 @@
   <section class="section reveal" id="contact">
     <div class="section-head">
       <div>
-        <div class="section-title" id="titleContact">ช่องทางการติดต่อ ♡</div>
+        <div class="section-title" id="titleContact">٭˚🍒∘˙ ช่องทางการติดต่อ</div>
         <div class="section-sub">ช่องทางการติดต่อร้าน</div>
       </div>
       <span class="small-link">Contact us</span>
     </div>
-
     <div class="contact-card-stack">
       <div class="glass contact-banner">
-        <div class="contact-badges">
-          <span class="badge-line">LINE</span>
-          <span class="badge-fb">f</span>
-        </div>
-        <div class="contact-info">
-          <b>ช่องทางการติดต่อ</b>
-          <p>Contact Us</p>
-        </div>
+        <div class="contact-badges"><span class="badge-line">LINE</span><span class="badge-fb">f</span></div>
+        <div class="contact-info"><b>ช่องทางการติดต่อ</b><p>Contact Us</p></div>
         <button class="soft-btn tap" onclick="openContactModal()">ดูข้อมูล</button>
       </div>
-
       <div class="glass channel-row">
         <div class="channel-icon line">LINE</div>
-        <div class="channel-text">
-          <b>LINE</b>
-          <p>ทักแชทสอบถาม / สั่งซื้อ</p>
-        </div>
+        <div class="channel-text"><b>LINE</b><p>ทักแชทสอบถาม / สั่งซื้อ</p></div>
         <button class="soft-btn tap" onclick="return contactLink('line')">ติดต่อเรา</button>
       </div>
-
       <div class="glass channel-row">
         <div class="channel-icon fb">f</div>
-        <div class="channel-text">
-          <b>Facebook</b>
-          <p>ทักแชทสอบถาม / สั่งซื้อ</p>
-        </div>
+        <div class="channel-text"><b>Facebook</b><p>ทักแชทสอบถาม / สั่งซื้อ</p></div>
         <button class="ghost-btn tap" onclick="return contactLink('facebook')">ทักแชท</button>
       </div>
     </div>
@@ -288,7 +275,7 @@
   <section class="section reveal" id="portfolio">
     <div class="section-head">
       <div><div class="section-title" id="titlePortfolio">ตัวอย่างผลงาน</div><div class="section-sub">ตัวอย่างผลงานที่ผ่านมา</div></div>
-      <span class="small-link">Our work ♡</span>
+      <span class="small-link">Our work 🦢</span>
     </div>
     <div class="portfolio" id="portfolioGrid"></div>
   </section>
@@ -308,19 +295,28 @@
       <div class="section-sub">ตรวจสอบสถานะงานของคุณ</div>
     </div></div>
     <div class="queue-box">
-      <div><h3>เช็กคิวงานของคุณ ♡</h3><p>ตรวจสอบความคืบหน้าของงาน</p></div>
+      <div><h3>เช็กคิวงานของคุณ 🦢</h3><p>ตรวจสอบความคืบหน้าของงาน</p></div>
       <button class="queue-btn tap" onclick="openQueue()">เช็กคิว →</button>
     </div>
   </section>
 
-  <footer class="footer" id="footerText">Thank you for visiting Hang Ji ♡<br>Have a lovely day! ✿</footer>
+  <section class="section reveal" id="payment">
+    <div class="section-head"><div>
+      <div class="section-title">บัญชีสำหรับโอนเงิน</div>
+      <div class="section-sub">โอนแล้วส่งสลิปให้ร้านทางแชทได้เลยค่ะ</div>
+    </div></div>
+    <div class="glass" id="payCard" style="padding:18px;text-align:center"></div>
+  </section>
+
+  <footer class="footer" id="footerText">Thank you for visiting Hang Ji Ი ᰍ ݃<br>Have a lovely day! 🥞</footer>
 </div>
 
 <nav class="bottom-nav">
-  <button class="nav-item tap active" data-t="top" onclick="go('top')"><span>⌂</span>หน้าหลัก</button>
-  <button class="nav-item tap" data-t="products" onclick="go('products')"><span>▤</span>สินค้า</button>
-  <button class="nav-item tap" data-t="queue" onclick="openQueue()"><span>♡</span>เช็กคิว</button>
-  <button class="nav-item tap" data-t="contact" onclick="go('contact')"><span>☏</span>ติดต่อ</button>
+  <button class="nav-item tap active" data-t="top" onclick="go('top')"><span>Ი</span>หน้าหลัก</button>
+  <button class="nav-item tap" data-t="products" onclick="go('products')"><span>🥞</span>สินค้า</button>
+  <button class="nav-item tap" data-t="payment" onclick="go('payment')"><span>𖦹</span>บัญชี</button>
+  <button class="nav-item tap" data-t="queue" onclick="openQueue()"><span>🦢</span>เช็กคิว</button>
+  <button class="nav-item tap" data-t="contact" onclick="go('contact')"><span>🍒</span>ติดต่อ</button>
 </nav>
 
 <div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
@@ -346,48 +342,30 @@ firebase.initializeApp(firebaseConfig);
 const db = firebase.firestore();
 db.settings({ experimentalForceLongPolling: true, useFetchStreams: false });
 
-const THEME_COLORS = {
-  mint:"#DCE9FA",
-  mint2:"#95BAEB",
-  mint3:"#930400",
-  mintAccent:"#95BAEB",
-  brown:"#A34D48",
-  brownDark:"#930400",
-  bgTop:"#FDFBF0",
-  bgMid:"#FDFBF0",
-  bgBot:"#FDFBF0"
-};
-
 const DEFAULT_DATA = {
-  shopName: "Hang Ji",
-  headerSub: "ONLINE STORE",
-  shopBio: "Welcome to my little shop",
+  shopName: "Hang Ji", headerSub: "ONLINE STORE", shopBio: "Welcome to my little shop",
   openStatus: "OPEN FOR ORDER",
-  coverTitle: "Hang Ji ♡",
-  coverSub: "YOUR LITTLE ONLINE SHOP",
-  footerText: "Thank you for visiting Hang Ji ♡\nHave a lovely day! ✿",
-  line: "https://line.me",
-  facebook: "https://facebook.com",
-  bankName: "ธนาคารกสิกรไทย (KBank)",
-  accountNo: "000-0-00000-0",
-  accountName: "ชื่อบัญชีร้าน Hang Ji",
+  footerText: "Thank you for visiting Hang Ji Ი ᰍ ݃\nHave a lovely day! 🥞",
+  line: "https://line.me", facebook: "https://facebook.com",
+  bankName: "ธนาคารกสิกรไทย (KBank)", accountNo: "000-0-00000-0", accountName: "ชื่อบัญชีร้าน Hang Ji",
   qr: "", cover: "", avatar: "",
   portfolio: ["", "", "", ""],
-  colors: { ...THEME_COLORS },
   functions: { payment: true, portfolio: true, products: true, queue: true, contact: true },
-  customFunctions: [],
-  products: [],
-  queue: [],
-  titles: { products:"สินค้าและบริการ", portfolio:"ตัวอย่างผลงาน", queue:"เช็กคิวงาน", contact:"ช่องทางการติดต่อ ♡" }
+  customFunctions: [], products: [], queue: [],
+  titles: {
+    products:"สินค้าและบริการ",
+    portfolio:"ตัวอย่างผลงาน",
+    queue:"เช็กคิวงาน",
+    contact:"٭˚🍒∘˙ ช่องทางการติดต่อ"
+  }
 };
-
 const Q_LABELS = { wait:"รอคิว", doing:"กำลังทำ", done:"เสร็จแล้ว", sent:"ส่งมอบแล้ว" };
 let DATA = structuredClone(DEFAULT_DATA);
 
 const $=id=>document.getElementById(id);
 function escapeHTML(s){return String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);}
 function safeURL(u){return /^https?:\/\//i.test((u||"").trim())?u.trim():"";}
-function copyText(txt, msg="คัดลอกเรียบร้อยแล้ว ♡"){
+function copyText(txt, msg="คัดลอกเรียบร้อยแล้ว Ი ᰍ ݃"){
   navigator.clipboard.writeText(txt).then(()=>showToast(msg)).catch(()=>showToast("ไม่สามารถคัดลอกได้"));
 }
 
@@ -395,9 +373,7 @@ db.collection("store").doc("config").onSnapshot(doc => {
   if (doc.exists) {
     const d = doc.data();
     DATA = {
-      ...DEFAULT_DATA,
-      ...d,
-      colors: { ...THEME_COLORS },
+      ...DEFAULT_DATA, ...d,
       functions: { ...DEFAULT_DATA.functions, ...(d.functions||{}) },
       titles: { ...DEFAULT_DATA.titles, ...(d.titles||{}) },
       portfolio: Array.isArray(d.portfolio) ? d.portfolio : ["","","",""],
@@ -410,34 +386,9 @@ db.collection("store").doc("config").onSnapshot(doc => {
 });
 
 function applyStore(){
-  const c = {
-    mint:"#DCE9FA",
-    mint2:"#95BAEB",
-    mint3:"#930400",
-    mintAccent:"#95BAEB",
-    brown:"#A34D48",
-    brownDark:"#930400",
-    bgTop:"#FDFBF0",
-    bgMid:"#FDFBF0",
-    bgBot:"#FDFBF0"
-  };
-  const r = document.documentElement.style;
-  r.setProperty("--mint", c.mint);
-  r.setProperty("--mint-2", c.mint2);
-  r.setProperty("--mint-3", c.mint3);
-  r.setProperty("--mint-accent", c.mintAccent || c.mint);
-  r.setProperty("--brown", c.brown);
-  r.setProperty("--brown-dark", c.brownDark);
-  r.setProperty("--bg-top", c.bgTop);
-  r.setProperty("--bg-mid", c.bgMid);
-  r.setProperty("--bg-bot", c.bgBot);
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", c.bgTop);
-
   document.title = `${DATA.shopName} | Online Store`;
-  $("loaderTitle").textContent = DATA.shopName;
-  $("headerLogo").textContent = DATA.shopName;
+  ["loaderTitle","headerLogo","shopName"].forEach(id=>{const el=$(id);if(el)el.textContent=DATA.shopName;});
   $("headerSub").textContent = DATA.headerSub;
-  $("shopName").textContent = DATA.shopName;
   $("shopBio").textContent = DATA.shopBio;
   $("openStatus").textContent = DATA.openStatus;
   $("footerText").innerHTML = escapeHTML(DATA.footerText).replace(/\n/g, "<br>");
@@ -446,7 +397,7 @@ function applyStore(){
   $("titleProducts").textContent = t.products || "สินค้าและบริการ";
   $("titlePortfolio").textContent = t.portfolio || "ตัวอย่างผลงาน";
   $("titleQueue").textContent = t.queue || "เช็กคิวงาน";
-  $("titleContact").textContent = t.contact || "ช่องทางการติดต่อ ♡";
+  $("titleContact").textContent = t.contact || "٭˚🍒∘˙ ช่องทางการติดต่อ";
 
   const cov = safeURL(DATA.cover), av = safeURL(DATA.avatar);
   const oldCov = $("cover").querySelector("img");
@@ -456,14 +407,27 @@ function applyStore(){
   } else if (oldCov) oldCov.remove();
   $("avatar").innerHTML = av ? `<img src="${escapeHTML(av)}" alt="${escapeHTML(DATA.shopName)}">` : `<div>♡</div>`;
 
-  const fn = DATA.functions;
-  $("portfolio").classList.toggle("hidden", fn.portfolio === false);
-  $("products").classList.toggle("hidden", fn.products === false);
-  $("queue").classList.toggle("hidden", fn.queue === false);
-  $("contact").classList.toggle("hidden", fn.contact === false);
+  ["portfolio","products","queue","contact","payment"].forEach(id=>
+    $(id).classList.toggle("hidden", DATA.functions[id] === false));
+  document.querySelector('.nav-item[data-t="payment"]').style.display = DATA.functions.payment === false ? "none" : "";
 
   renderPortfolio();
   renderProducts();
+  renderPayment();
+}
+
+function renderPayment(){
+  if(!DATA.accountNo || DATA.accountNo===DEFAULT_DATA.accountNo){
+    $("payCard").innerHTML="<p>ร้านยังไม่ได้ใส่เลขบัญชี สอบถามทางแชทได้ค่ะ</p>";
+    return;
+  }
+  const qr=safeURL(DATA.qr);
+  $("payCard").innerHTML=`
+    ${qr?`<img src="${escapeHTML(qr)}" alt="QR โอนเงิน" style="width:100%;max-width:210px;border-radius:14px">`:""}
+    <p>${escapeHTML(DATA.bankName)}</p>
+    <div class="price" style="font-size:24px;user-select:all">${escapeHTML(DATA.accountNo)}</div>
+    <p>${escapeHTML(DATA.accountName)}</p>
+    <button class="soft-btn tap" onclick="copyText(DATA.accountNo,'คัดลอกเลขบัญชีแล้ว 𖦹')">คัดลอกเลขบัญชี</button>`;
 }
 
 window.addEventListener("load",()=>setTimeout(()=>{
@@ -471,7 +435,7 @@ window.addEventListener("load",()=>setTimeout(()=>{
   setTimeout(()=>$("loader").remove(),700);
 },1000));
 
-const SYMS=["♡","✿","✦","✧","❀","♥"];
+const SYMS=["Ი","🥞","𖦹","🦢","🍒","✦"];
 document.addEventListener("pointerdown",e=>{
   const ring=document.createElement("div");
   ring.className="fx-ring";ring.style.left=e.clientX+"px";ring.style.top=e.clientY+"px";
@@ -497,33 +461,31 @@ function openModal(html){$("modalBody").innerHTML=html;$("modal").classList.add(
 function closeModal(){$("modal").classList.remove("show");}
 
 function getCatalog(){
-  const fromAdminProd = (DATA.products || []).filter(p => p.on !== false);
-  const fromCustomFn = (DATA.customFunctions || []).map(item => ({
-    id: item.id, name: item.name, price: item.price || 0, desc: item.desc || "", img: "", on: true
-  }));
-  return [...fromAdminProd, ...fromCustomFn];
+  const a = (DATA.products || []).filter(p => p.on !== false);
+  const b = (DATA.customFunctions || []).map(x => ({ id:x.id, name:x.name, price:x.price||0, desc:x.desc||"", img:"", on:true }));
+  return [...a, ...b];
 }
 
 function renderProducts(){
   const kw=$("search").value.trim().toLowerCase();
-  const list=getCatalog().filter(p=>(p.name||"").toLowerCase().includes(kw)||(p.desc||"").toLowerCase().includes(kw));
+  const all=getCatalog();
+  const list=all.filter(p=>(p.name||"").toLowerCase().includes(kw)||(p.desc||"").toLowerCase().includes(kw));
   $("productGrid").innerHTML=list.length?list.map((p,i)=>{
-    const imgUrl = safeURL(p.img);
+    const img = safeURL(p.img);
+    const realIdx = all.indexOf(p);
     return `
     <article class="product-card" style="animation-delay:${i*60}ms">
-      <div class="product-img">
-        ${imgUrl ? `<img src="${escapeHTML(imgUrl)}" alt="${escapeHTML(p.name)}">` : `<span>♡</span>`}
-      </div>
+      <div class="product-img">${img ? `<img src="${escapeHTML(img)}" alt="${escapeHTML(p.name)}">` : `<span>🥞</span>`}</div>
       <div class="product-info">
         <h3>${escapeHTML(p.name)}</h3>
         <p>${escapeHTML(p.desc)}</p>
         <div class="product-bottom">
           <span class="price"><small>เริ่ม </small>฿${Number(p.price||0).toLocaleString()}</span>
-          <button class="add-btn tap" onclick="showProduct(${i})">สั่งซื้อ</button>
+          <button class="add-btn tap" onclick="showProduct(${realIdx})">สั่งซื้อ</button>
         </div>
       </div>
     </article>`;
-  }).join(""):`<div class="empty">ไม่พบสินค้าที่ค้นหา ♡</div>`;
+  }).join(""):`<div class="empty">ไม่พบสินค้าที่ค้นหา Ი ᰍ ݃</div>`;
 }
 
 function showProduct(idx){
@@ -534,7 +496,7 @@ function showProduct(idx){
     <div class="modal-price">฿${Number(p.price||0).toLocaleString()}</div>
     <input class="modal-input" id="orderCustomer" placeholder="ชื่อเล่น / ไอดี LINE ของคุณ">
     <input class="modal-input" id="orderNote" placeholder="รายละเอียดเพิ่มเติม (ถ้ามี)">
-    <button class="primary-btn tap" onclick="submitOrder(${idx})">คัดลอกออเดอร์ & ทักแชทร้าน ♡</button>
+    <button class="primary-btn tap" onclick="submitOrder(${idx})">คัดลอกออเดอร์ & ทักแชทร้าน Ი ᰍ ݃</button>
   `);
 }
 
@@ -542,7 +504,7 @@ function submitOrder(idx){
   const p=getCatalog()[idx];if(!p)return;
   const cust=$("orderCustomer").value.trim() || "ไม่ระบุชื่อ";
   const note=$("orderNote").value.trim() || "-";
-  const text=`🌸 สั่งซื้อจากร้าน ${DATA.shopName} 🌸\n• รายการ: ${p.name} (฿${p.price})\n• ลูกค้า: ${cust}\n• รายละเอียด: ${note}`;
+  const text=`🥞 สั่งซื้อจากร้าน ${DATA.shopName} 🥞\n• รายการ: ${p.name} (฿${p.price})\n• ลูกค้า: ${cust}\n• รายละเอียด: ${note}`;
   copyText(text, "คัดลอกออเดอร์แล้ว! กำลังเปิดแชท...");
   setTimeout(()=>{ closeModal(); contactLink('line'); }, 1200);
 }
@@ -551,13 +513,13 @@ function renderPortfolio(){
   const pf = (DATA.portfolio || []).filter(Boolean).length ? DATA.portfolio : ["","","",""];
   $("portfolioGrid").innerHTML=pf.map((url,i)=>{
     const src=safeURL(url);
-    return `<div class="work tap">${src?`<img src="${escapeHTML(src)}" alt="Work ${i+1}" loading="lazy">`:`<span>✿<br>ตัวอย่างงาน 0${i+1}</span>`}<em>♡</em></div>`;
+    return `<div class="work tap">${src?`<img src="${escapeHTML(src)}" alt="Work ${i+1}" loading="lazy">`:`<span>🦢<br>ตัวอย่างงาน 0${i+1}</span>`}<em>Ი</em></div>`;
   }).join("");
 }
 
 function openQueue(){
   openModal(`
-    <h3>${escapeHTML(DATA.titles.queue || "เช็กคิวงาน")} ♡</h3>
+    <h3>${escapeHTML(DATA.titles.queue || "เช็กคิวงาน")} 🦢</h3>
     <p>กรอกชื่อลูกค้าหรือชื่องานเพื่อค้นหาสถานะ</p>
     <input class="modal-input" id="queueCode" placeholder="เช่น คุณเอ หรือ ออกแบบเว็บ" autocomplete="off">
     <button class="primary-btn tap" onclick="checkQueue()">ตรวจสอบคิว</button>
@@ -568,25 +530,22 @@ function openQueue(){
 function checkQueue(){
   const kw=$("queueCode").value.trim().toLowerCase(), box=$("queueResult");
   if(!kw){box.innerHTML=`<p>กรุณากรอกคำค้นหา</p>`;return;}
-  const matches = (DATA.queue || []).filter(q =>
-    (q.name||"").toLowerCase().includes(kw) || (q.job||"").toLowerCase().includes(kw)
-  );
-  if(!matches.length){box.innerHTML=`<p>ไม่พบคิวที่ตรงกับ "${escapeHTML(kw)}" ค่ะ ♡</p>`;return;}
-  box.innerHTML = matches.map(q => `
+  const m = (DATA.queue || []).filter(q => (q.name||"").toLowerCase().includes(kw) || (q.job||"").toLowerCase().includes(kw));
+  if(!m.length){box.innerHTML=`<p>ไม่พบคิวที่ตรงกับ "${escapeHTML(kw)}" ค่ะ 🦢</p>`;return;}
+  box.innerHTML = m.map(q => `
     <div class="q-result-card">
       <b>${escapeHTML(q.name)} · ${escapeHTML(q.job)}</b><br>
       สถานะ: <b>${escapeHTML(Q_LABELS[q.status] || "รอคิว")}</b>
       ${q.due ? " · ส่ง " + escapeHTML(q.due) : ""}
       ${q.paid ? " · ชำระเงินแล้ว" : ""}
-    </div>
-  `).join("");
+    </div>`).join("");
 }
 
 function openContactModal(){
   const lineUrl = safeURL(DATA.line) || "https://line.me";
   const fbUrl = safeURL(DATA.facebook) || "https://facebook.com";
   openModal(`
-    <h3>ช่องทางการติดต่อ ♡</h3>
+    <h3>٭˚🍒∘˙ ช่องทางการติดต่อ</h3>
     <p>เลือกช่องทางที่สะดวกเพื่อทักแชทสอบถามหรือสั่งซื้อได้เลยค่ะ</p>
     <button class="primary-btn tap" onclick="window.open('${escapeHTML(lineUrl)}','_blank','noopener')">ทักแชททาง LINE</button>
     <button class="primary-btn tap" style="background:linear-gradient(135deg,#95BAEB,#6E97CF);color:#930400" onclick="window.open('${escapeHTML(fbUrl)}','_blank','noopener')">ทักแชททาง Facebook</button>
@@ -605,7 +564,7 @@ const navItems=[...document.querySelectorAll(".nav-item")];
 window.addEventListener("scroll",()=>{
   const y=window.scrollY+window.innerHeight*.4;
   let cur="top";
-  ["products","queue","contact"].forEach(id=>{const el=$(id);if(el&&!el.classList.contains("hidden")&&el.offsetTop<=y)cur=id;});
+  ["contact","products","queue","payment"].forEach(id=>{const el=$(id);if(el&&!el.classList.contains("hidden")&&el.offsetTop<=y)cur=id;});
   navItems.forEach(n=>n.classList.toggle("active",n.dataset.t===cur));
 },{passive:true});
 
